@@ -1,5 +1,3 @@
-# Attachments
-
 SEAS Attain allows documents to be uploaded and attached to either the student record or a specific packet instance. These are often supporting documentation and/or documents imported from a previous IEP system.
 
 There are two subfolders containing exported documents:
