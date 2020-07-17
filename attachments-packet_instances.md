@@ -1,3 +1,5 @@
+# Packet Instance Attachments
+
 This folder contains an index file in compressed CSV format, `index.csv.gz`, along with a number of folders containing the exported documents. The naming convention of the files and folders uses internal system identifiers to ensure that everything has a unique name. Since this convention will not be meaningful to you, there is an index file you can use to identity specific documents.
 
 The index file contains the following fields:
