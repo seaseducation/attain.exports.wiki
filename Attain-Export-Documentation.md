@@ -23,5 +23,7 @@ In this case `student_id` will not be a meaningful value without cross referenci
 Please note that any compressed CSV or JSON data have been compressed with the GZip algorithm and end with a `.gz` file extension. Most any compression software can be used to extract the compressed file within. We have verified these files open the following compression software:
 - 7-Zip (free)
 
+### Dates
+Dates are stored in a variety of field types in Attain. Sometimes as raw date values, and sometimes as specially-formatted text. Whenever possible dates (and times) are exported in ISO 8601 format (ex: `2009-06-15T13:45:30.0000000`) for universal compatibility.
 
 
