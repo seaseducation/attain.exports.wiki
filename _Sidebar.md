@@ -2,3 +2,5 @@
 - [Attachments](attachments)
   - [Packet Instance Attachments](attachments-packet_instances)
   - [Student Attachments](attachments-students)
+- [PDFs](pdf)
+  - [Goal Progress Reports](pdf-goal_progress_reports)
