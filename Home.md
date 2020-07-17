@@ -5,6 +5,8 @@ As a departing customer of SEAS Attain, you will be provided an export of data f
 The export folder will contain the following subfolders:
 
 - [attachments](attachments), which contain uploaded documents attached the student record or to a specific packet instance.
+-- [packet_instances](attachments-packet_instances): Uploaded documents attached to packet instances.
+-- [students](attachments-students): Uploaded documents attached to students.
 - [csv](csv), which contains a dump of your database data in compressed CSV format.
 - [json](json), which contains a dump of your database data in compressed JSON format.
 - [pdf](pdf), which contains an export of your packet instances and goal progress reports in PDF format.
