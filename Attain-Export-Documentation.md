@@ -8,3 +8,8 @@ The export folder will contain the following subfolders:
 
 Use the links on each item above to explore documentation about each folder and its contents.
 
+Please note that any compressed CSV or JSON data have been compressed with the GZip algorithm and end with a `.gz` file extension. Most any compression software can be used to extract the compressed file within. We have verified these files open the following compression software:
+- 7-Zip (free)
+
+
+
