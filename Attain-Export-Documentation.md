@@ -12,7 +12,11 @@ Use the links on each item above to explore documentation about each folder and 
 
 ### ID Values
 Most files will contain fields ending in `_id` with a description that they are a "Reference `id`" for another file. You will need to refer to the `id` field in the referenced file for additional information. For example, you may see a table with the following:
+
+| Field | Description |
+| --- | --- |
 | student_id | Reference `id` of the [student](csv-students) ... |
+
 In this case `student_id` will not be a meaningful value without cross referencing the students file. This example is used because you may expect that `student_id` will be meaningful to you on its own - it will not (see the documentation on the students file for locating a meaningful identifier for a student).
 
 ### Compression
