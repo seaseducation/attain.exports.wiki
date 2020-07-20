@@ -8,9 +8,9 @@ The index file contains the following fields:
 
 | Field | Type | Description |
 | --- | --- | --- |
-| student_id | int4 | Reference `id` of the [student](csv-students) to whose packet instance the document is attached. |
-| plan_id | int4 | Reference `id` of the [plan](csv-plans) containing the packet instance. |
-| packet_instance_id | int4 | Reference `id` of the [packet_instance](csv-packet_instances) the document is attached. |
-| packet_instance_attachment_id | int4 | Reference `id` of this document. |
+| student_id | integer | Reference `id` of the [student](csv-students) to whose packet instance the document is attached. |
+| plan_id | integer | Reference `id` of the [plan](csv-plans) containing the packet instance. |
+| packet_instance_id | integer | Reference `id` of the [packet_instance](csv-packet_instances) the document is attached. |
+| packet_instance_attachment_id | integer | Reference `id` of this document. |
 | name | varchar | User-assigned file name |
 | file | varchar | Path (relative to this folder) of the file containing the document. |
