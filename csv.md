@@ -2,6 +2,9 @@ This folder contains CSV exports of your raw data from the product database in [
 
 | File | Contents |
 | --- | --- |
+| [contact_addresses](csv-contact_addresses) | Addresses of student contacts. |
+| [contact_electronic_contacts](csv-contact_electronic_contacts) | Electronic contact methods of student contacts. |
+| [contacts](csv-contacts) | Student parent/guardian/contact information. |
 | [english_proficiency_levels](csv-english_proficiency_levels) | English proficiency levels configured in the application. |
 | [grade_levels](csv-grade_levels) | Grade levels configured in the application. |
 | [race_options](csv-race_options) | Racial identification codes configured in the application. |
