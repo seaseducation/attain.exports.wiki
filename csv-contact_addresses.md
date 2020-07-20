@@ -3,7 +3,7 @@ This file contains the addresses associated with a student contact.
 
 | Field | Type | Description |
 | --- | --- | --- |
-| id | integer | Reference `id` of the electronic contact record. |
+| id | integer | Reference `id` of the contact address record. |
 | city | varchar | City of the address. |
 | contact_id | integer | Reference `id` of the student [contact](csv-contacts) for which this is an address. |
 | country | varchar | Country of the address. |
