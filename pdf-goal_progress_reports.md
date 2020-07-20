@@ -6,9 +6,9 @@ This folder contains an index file in compressed CSV format, `index.csv.gz`, alo
 
 The index file contains the following fields:
 
-| Field | Description |
-| --- | --- |
-| student_id | Reference `id` of the [student](csv-students). |
-| plan_id | Reference `id` of the [plan](csv-plans) containing the packet instance. |
-| packet_instance_id | Reference `id` of the [packet_instance](csv-packet_instances) for which the goal progress was recorded. |
-| pdf_file | Path (relative to this folder) of the file containing the goal progress reports for the packet instance. |
+| Field | Type | Description |
+| --- | --- | --- |
+| student_id | integer | Reference `id` of the [student](csv-students). |
+| plan_id | integer | Reference `id` of the [plan](csv-plans) containing the packet instance. |
+| packet_instance_id | integer | Reference `id` of the [packet_instance](csv-packet_instances) for which the goal progress was recorded. |
+| pdf_file | varchar | Path (relative to this folder) of the file containing the goal progress reports for the packet instance. |
