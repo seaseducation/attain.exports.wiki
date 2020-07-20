@@ -20,3 +20,8 @@ This file contains information about staff members.
 | termination_notes | varchar | Notes about staff member's termination. |
 | termination_reason | varchar | Reason for staff member's termination. |
 | title | varchar | Staff member's job title. |
+
+A staff member may have multiple entries in the following:
+| File | Contents |
+| [staff_assignments](csv-staff_assignments) | Staff student assignments. |
+| [staff_schools](csv-staff_schools) | Staff school assignments. |
