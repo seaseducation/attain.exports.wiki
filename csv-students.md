@@ -7,7 +7,7 @@ This file contains records about individual students. Please note that meaningfu
 | at_risk | bool | Whether the student is considered to be "at risk". |
 | at_risk_reason | varchar | Reason the student's "at risk" status. |
 | class_of | integer | Student's expected year of graduation. |
-| custom_id | Custom district-assigned import identifier. This field may contain meaningful identifiers used by automated imports. |
+| custom_id | varchar | Custom district-assigned import identifier. This field may contain meaningful identifiers used by automated imports. |
 | date_of_birth | date | Student's date of birth. |
 | email | varchar | Student's email address. |
 | english_proficiency_level_id | integer | Reference `id` of the student's [English Proficiency Level](csv-english_proficiency_level). |
