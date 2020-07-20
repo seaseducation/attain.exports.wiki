@@ -6,11 +6,11 @@ This folder contains an index file in compressed CSV format, `index.csv.gz`, alo
 
 The index file contains the following fields:
 
-| Field | Description |
-| --- | --- |
-| student_id | Reference `id` of the [student](csv-students) to whose packet instance the document is attached. |
-| plan_id | Reference `id` of the [plan](csv-plans) containing the packet instance. |
-| packet_instance_id | Reference `id` of the [packet_instance](csv-packet_instances) the document is attached. |
-| packet_instance_attachment_id | Reference `id` of this document. |
-| name | User-assigned file name |
-| file | Path (relative to this folder) of the file containing the document. |
+| Field | Type | Description |
+| --- | --- | --- |
+| student_id | int4 | Reference `id` of the [student](csv-students) to whose packet instance the document is attached. |
+| plan_id | int4 | Reference `id` of the [plan](csv-plans) containing the packet instance. |
+| packet_instance_id | int4 | Reference `id` of the [packet_instance](csv-packet_instances) the document is attached. |
+| packet_instance_attachment_id | int4 | Reference `id` of this document. |
+| name | varchar | User-assigned file name |
+| file | varchar | Path (relative to this folder) of the file containing the document. |
