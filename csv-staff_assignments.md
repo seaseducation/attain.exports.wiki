@@ -14,4 +14,4 @@ This file contains the students that are assigned to staff members.
 | staff_id | integer | Reference `id` of the [staff member](csv-staffs) to which the student is assigned. |
 | start_date | date | First effective date of the assignment. |
 | student_id | integer | Reference `id` of the [student](csv-students) that is assigned to the staff member. |
-| watch_list | bool | Whether the staff member has the student in their application watch list. |
+| watch_list | bool | Obsolete field that will be removed in the future. |
