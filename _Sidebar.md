@@ -9,6 +9,7 @@
   - [Schools](csv-schools)
   - [Staff](csv-staffs)
     - [Staff School Assignments](csv-staff_schools)
+    - [Staff Student Assignments](csv-staff_assignments)
   - [Students](csv-students)
     - [Contacts](csv-contacts)
 - [PDFs](pdf)
