@@ -9,5 +9,5 @@ This folder contains CSV exports of your raw data from the product database in [
 | [schools](csv-schools) | Schools and buildings. |
 | [staff_schools](csv-staff_schools) | Staff member school assignments. |
 | [staffs](csv-staffs) | Staff members. |
-| [student_fields](csv-student_fields) | Extra student information fields configured in the application. |
+| [student_field_types](csv-student_field_types) | Extra student information fields configured in the application. |
 | [students](csv-students) | Students. |
