@@ -29,7 +29,7 @@ CSV and JSON files are compressed using GZip compression and bear a `.gz` file e
 - 7-Zip (free)
 
 ### CSV Files
-CSV exports adhere strictly to [RFC-4180 Section 2](https://tools.ietf.org/html/rfc4180#section-2). The relevant parts are quoted below with additional information that may be useful
+CSV exports adhere strictly to [RFC-4180 Section 2](https://tools.ietf.org/html/rfc4180#section-2). The relevant parts are quoted below with additional information that may be useful.
 
 ````
 2.  Definition of the CSV Format
