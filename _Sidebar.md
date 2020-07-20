@@ -5,6 +5,7 @@
 - [CSVs](csv) (incomplete)
   - [school_districts](csv-school_districts)
   - [schools](csv-schools) (incomplete)
+  - [staff_schools](csv-staff_schools)
   - [staffs](csv-staffs)
 - [PDFs](pdf)
   - [Goal Progress Reports](pdf-goal_progress_reports)
