@@ -6,6 +6,7 @@ This folder contains CSV exports of your raw data from the product database in [
 | [contact_electronic_contacts](csv-contact_electronic_contacts) | Electronic contact methods of student contacts. |
 | [contacts](csv-contacts) | Student parent/guardian/contact information. |
 | [english_proficiency_levels](csv-english_proficiency_levels) | English proficiency levels configured in the application. |
+| [enrollments](csv-enrollments) | Student school enrollments. |
 | [grade_levels](csv-grade_levels) | Grade levels configured in the application. |
 | [race_options](csv-race_options) | Racial identification codes configured in the application. |
 | [school_districts](csv-school_districts) | Logical groups of schools that represent a Local Education Agency. |
@@ -15,5 +16,6 @@ This folder contains CSV exports of your raw data from the product database in [
 | [staffs](csv-staffs) | Staff members. |
 | [student_addresses](csv-student_addresses) | Known student addresses. |
 | [student_field_types](csv-student_field_types) | Extra student information fields configured in the application. |
+| [student_fields](csv-student_fields) | Extra student information field values. |
 | [students](csv-students) | Students. |
 | [student_races](csv-student_races) | Student racial demographics. |
