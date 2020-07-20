@@ -14,8 +14,8 @@ For identification purposes, `client_school_code` will generally contain a meani
 | fax_number | varchar | School fax number. |
 | lea | varchar | Code of the school's LEA. |
 | name | varchar | Name of the school. |
-| organization_type | varchar | **???** |
-| person_code | varchar | **???** |
+| organization_type | varchar | Unused. |
+| person_code | varchar | Unused. |
 | phone_number | varchar | School phone number. |
 | postal_code | varchar | Postal/ZIP code component of the school address. |
 | school_district_id | varchar | Reference `id` of the [school_district](csv-school_districts) that is the school's Local Education Agency. |
@@ -26,5 +26,5 @@ For identification purposes, `client_school_code` will generally contain a meani
 | street_address_1 | varchar | Street address component of the school address. |
 | street_address_2 | varchar | Street address component of the school address. |
 | title_1_status | varchar | School Title I status. |
-| total_instructional_minutes | integer | **Total instructional minutes at the school per ???**|
+| total_instructional_minutes | integer | Total instructional minutes at the school per day for LRE calculations. |
 | url | varchar | URI for the school's website. |
