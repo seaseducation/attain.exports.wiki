@@ -8,3 +8,4 @@ This folder contains CSV exports of your raw data from the product database in [
 | [schools](csv-schools) | Schools and buildings. |
 | [staff_schools](csv-staff_schools) | Staff member school assignments. |
 | [staffs](csv-staffs) | Staff members. |
+| [students](csv-students) | Students. |
