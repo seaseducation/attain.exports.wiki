@@ -10,6 +10,7 @@ This folder contains CSV exports of your raw data from the product database in [
 | [staff_assignments](csv-staff_assignments) | Students assigned to staff members. |
 | [staff_schools](csv-staff_schools) | Staff member school assignments. |
 | [staffs](csv-staffs) | Staff members. |
+| [student_addresses](csv-student_addresses) | Known student addresses. |
 | [student_field_types](csv-student_field_types) | Extra student information fields configured in the application. |
 | [students](csv-students) | Students. |
 | [student_races](csv-student_races) | Student racial demographics. |
