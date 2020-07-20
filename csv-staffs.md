@@ -23,5 +23,6 @@ This file contains information about staff members.
 
 A staff member may have multiple entries in the following:
 | File | Contents |
+| --- | --- |
 | [staff_assignments](csv-staff_assignments) | Staff student assignments. |
 | [staff_schools](csv-staff_schools) | Staff school assignments. |
