@@ -4,6 +4,7 @@
   - [Student Attachments](attachments-students)
 - [CSVs](csv)
   - [school_districts](csv-school_districts)
+  - [schools](csv-schools) (incomplete)
 - [PDFs](pdf)
   - [Goal Progress Reports](pdf-goal_progress_reports)
   - [Packet Instances Printouts](pdf-packet_instances)
