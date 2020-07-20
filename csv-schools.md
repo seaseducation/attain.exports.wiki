@@ -26,5 +26,5 @@ For identification purposes, `client_school_code` will generally contain a meani
 | street_address_1 | varchar | Street address component of the school address. |
 | street_address_2 | varchar | Street address component of the school address. |
 | title_1_status | varchar | School Title I status. |
-| total_instructional_minutes | integer | Total instructional minutes at the school per day for LRE calculations. |
+| total_instructional_minutes | integer | Total instructional minutes at the school per week for LRE calculations. |
 | url | varchar | URI for the school's website. |
