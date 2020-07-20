@@ -2,7 +2,7 @@ This folder contains CSV exports of your raw data from the product database in [
 
 | File | Contents |
 | --- | --- |
-| [english_proficiency_levels][csv-english_proficiency_levels] | English proficiency levels configured in the application. |
+| [english_proficiency_levels](csv-english_proficiency_levels) | English proficiency levels configured in the application. |
 | [grade_levels](csv-grade_levels) | Grade levels configured in the application. |
 | [school_districts](csv-school_districts) | Logical groups of schools that represent a Local Education Agency. |
 | [schools](csv-schools) | Schools and buildings. |
