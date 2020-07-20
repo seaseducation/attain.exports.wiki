@@ -17,5 +17,6 @@ This folder contains CSV exports of your raw data from the product database in [
 | [student_addresses](csv-student_addresses) | Known student addresses. |
 | [student_field_types](csv-student_field_types) | Extra student information fields configured in the application. |
 | [student_fields](csv-student_fields) | Extra student information field values. |
+| [student_notes](csv-student_notes) | User-entered notes about students. |
 | [students](csv-students) | Students. |
 | [student_races](csv-student_races) | Student racial demographics. |
