@@ -1,5 +1,5 @@
 # Race Options
-This file contains the racial codes and descriptions that are configured in the application.
+This file contains the selectable racial codes and descriptions that are configured in the application.
 
 | Field | Type | Description |
 | --- | --- | --- |
