@@ -5,6 +5,7 @@
 - [CSVs](csv) (incomplete)
   - [English Proficiency Levels](csv-english_proficiency_levels)
   - [Grade Levels](csv-grade_levels)
+  - [Race Options](csv-race_options)
   - [School Districts](csv-school_districts)
   - [Schools](csv-schools)
   - [Staff](csv-staffs)
