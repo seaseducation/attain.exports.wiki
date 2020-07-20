@@ -19,9 +19,7 @@ For identification purposes, `client_school_code` will generally contain a meani
 | phone_number | varchar | School phone number. |
 | postal_code | varchar | Postal/ZIP code component of the school address. |
 | school_district_id | varchar | Reference `id` of the [school_district](csv-school_districts) that is the school's Local Education Agency. |
-| school_status | varchar | One of the following values:
-- Open
-- Closed |
+| school_status | varchar | One of the following values: <ul><li>Open</li><li>Closed</li></ul> |
 school_type
 state
 state_id
