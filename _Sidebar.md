@@ -15,6 +15,7 @@
     - [Contacts](csv-contacts)
       - [Contact Addresses](csv-contact_addresses)
       - [Electronic Contacts](csv-contact_electronic_contacts)
+    - [Races](csv-student_races)
 - [PDFs](pdf)
   - [Goal Progress Reports](pdf-goal_progress_reports)
   - [Packet Instances Printouts](pdf-packet_instances)
