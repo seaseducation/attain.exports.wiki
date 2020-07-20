@@ -39,7 +39,10 @@ CSV exports adhere strictly to [RFC-4180 Section 2](https://tools.ietf.org/html/
 
        aaa,bbb,ccc CRLF
        zzz,yyy,xxx CRLF
+````
+Note: Exports created before 2020-07-20 had `LF` line delimiters. Exports created on-or-after that date will contain `CRLF` line delimiters indicated in this specification.
 
+````
    2.  The last record in the file may or may not have an ending line
        break.  For example:
 
