@@ -40,5 +40,5 @@ This file contains student contacts (parents, guardians, etc).
 Contacts may have multiple entries in the following: 
 | File | Contents |
 | --- | --- |
-| [Contact Addresses](csv-contact_addresses) | Addresses for contacts. |
-| [Contact Electronic Contacts](csv-contact-electronic-contacts) | Phone number and email addresses for contacts. |
+| [contact_addresses](csv-contact_addresses) | Addresses for contacts. |
+| [contact_electronic_contacts](csv-contact_electronic_contacts) | Phone number and email addresses for contacts. |
