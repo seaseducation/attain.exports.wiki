@@ -36,3 +36,9 @@ This file contains student contacts (parents, guardians, etc).
 | relationship_type | varchar | The contact's relationship to the student. |
 | start_date | date | First effective date of the contact assignment. |
 | student_id | integer | Reference `id` of the [student](csv-students) for which this is a contact. |
+
+Contacts may have multiple entries in the following: 
+| File | Contents |
+| --- | --- |
+| [Contact Addresses](csv-contact_addresses) | Addresses for contacts. |
+| [Contact Electronic Contacts](csv-contact-electronic-contacts) | Phone number and email addresses for contacts. |
