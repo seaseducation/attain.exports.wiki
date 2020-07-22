@@ -3,6 +3,7 @@
   - [Packet Instance Attachments](attachments-packet_instances)
   - [Student Attachments](attachments-students)
 - [CSVs](csv) (incomplete)
+  - [Disabilities](csv-disabilities)
   - [English Proficiency Levels](csv-english_proficiency_levels)
   - [Grade Levels](csv-grade_levels)
   - [Race Options](csv-race_options)
