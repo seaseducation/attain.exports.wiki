@@ -18,6 +18,7 @@
       - [Contact Addresses](csv-contact_addresses)
       - [Electronic Contacts](csv-contact_electronic_contacts)
       - [Student Fields](csv-student_fields)
+      - [Student Identifiers](csv-student_identifiers)
     - [Enrollments](csv-enrollments)
     - [Notes](csv-student_notes)
     - [Races](csv-student_races)
