@@ -11,6 +11,7 @@
   - [Staff](csv-staffs)
     - [Staff School Assignments](csv-staff_schools)
     - [Staff Student Assignments](csv-staff_assignments)
+  - [Student Identifier Types](csv-student_identifier_types)
   - [Students](csv-students)
     - [Student Addresses](csv-student_addresses)
     - [Contacts](csv-contacts)
