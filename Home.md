@@ -1,4 +1,4 @@
-**Please note: This documentation is a work-in-progress. Any pages listed in the sidebar to the right with \*\* before their name are not yet complete.**
+**Please note: This documentation is a work-in-progress. Any pages not listed or listed in the sidebar to the right with \*\* before their name are not yet complete.**
 
 # Attain Exports
 
