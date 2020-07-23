@@ -24,7 +24,7 @@
     - [Enrollments](csv-enrollments)
     - [Notes](csv-student_notes)
     - [Plans](csv-plans)
-      - [** Plan Attributes](csv-plan_attributes)
+      - [Plan Attributes](csv-plan_attributes)
       - [** Packet Instances](csv-packet_instances)
     - [Races](csv-student_races)
     - [Student Fields](csv-student_fields)
