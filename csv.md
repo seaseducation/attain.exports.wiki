@@ -5,7 +5,7 @@ This folder contains CSV exports of your raw data from the product database in [
 | [contact_addresses](csv-contact_addresses) | Addresses of student contacts. |
 | [contact_electronic_contacts](csv-contact_electronic_contacts) | Electronic contact methods of student contacts. |
 | [contacts](csv-contacts) | Student parent/guardian/contact information. |
-| [delay_reasons](csv-delay_reasons) | Type of reason codes for why packet instances were not completed by their due dates. |
+| [delay_reasons](csv-delay_reasons) | Types of reason codes for why packet instances were not completed by their due dates. |
 | [disabilities](csv-disabilities) | Disability/exceptionality types. |
 | [disability_instances](csv-disability_instances) | Student disabilities/exceptionalities. |
 | [english_proficiency_levels](csv-english_proficiency_levels) | English proficiency levels configured in the application. |
