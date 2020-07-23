@@ -10,6 +10,7 @@ This folder contains CSV exports of your raw data from the product database in [
 | [english_proficiency_levels](csv-english_proficiency_levels) | English proficiency levels configured in the application. |
 | [enrollments](csv-enrollments) | Student school enrollments. |
 | [grade_levels](csv-grade_levels) | Grade levels configured in the application. |
+| [plan_attributes](csv-plan_attributes) | Custom values extracted/computed from plan or packet contents. This is commonly where important dates and other information is captured. |
 | [plan_statuses](csv-plan_statuses) | Possible plan status values. |
 | [plans](csv-plans) | Student special education plans. |
 | [race_options](csv-race_options) | Racial identification codes configured in the application. |
