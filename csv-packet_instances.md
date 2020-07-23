@@ -1,7 +1,9 @@
 # Packet Instances
-This file contains the header information of individual student special education document packets. All times are in UTC.
+This file contains the header information of individual student special education document packets.
 
 All services and many disabilities will be tied to an entry in this file.
+
+All times are in UTC.
 
 | Field | Type | Description |
 | --- | --- | --- |
