@@ -6,4 +6,8 @@ Most values from packets used for reports that do not have dedicated fields in o
 | Field | Type | Description |
 | --- | --- | --- |
 | id | uuid | Reference `id` of the plan attribute value. |
- 
+| key | varchar | Key value of the attribute type. This value is not likely to be meaningful, but may distinguish between attribute values with the same name. |
+| name | varchar | Meaningful name of the attribute value. |
+| plan_id | integer | Reference `id` of the student `[plan](csv-plans)` to which the value applies or from which the value was extracted. |
+| student_id | integer | Reference `id` of the [student](csv-students)` to which the value applies. |
+| value | varchar | Value of the attribute. |
