@@ -6,6 +6,7 @@
   - [Disabilities](csv-disabilities)
   - [English Proficiency Levels](csv-english_proficiency_levels)
   - [Grade Levels](csv-grade_levels)
+  - [Plan Statuses](csv-plan_statuses)
   - [Race Options](csv-race_options)
   - [School Districts](csv-school_districts)
   - [Schools](csv-schools)
