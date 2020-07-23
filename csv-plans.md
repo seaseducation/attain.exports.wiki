@@ -15,3 +15,9 @@ This file contains student special education plans.
 | program_type | varchar | Program type of the plan. |
 | start_date | date | First effective date of the plan. |
 | student_id | integer | Reference `id` of the student the plan was created for. |
+
+A student plan may have multiple entries in each of the following:
+| File | Contents |
+| --- | --- |
+| [plan_attributes](csv-plan_attributes) | Custom values extracted from the plan or its packets. |
+| [packet_instances](csv-packet_instances) | Individual student special education plan packets. |
