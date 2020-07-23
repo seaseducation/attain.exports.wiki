@@ -22,6 +22,7 @@
     - [Disability Instances](csv-disability_instances)
     - [Enrollments](csv-enrollments)
     - [Notes](csv-student_notes)
+    - [Plans](csv-plans)
     - [Races](csv-student_races)
     - [Student Fields](csv-student_fields)
     - [Student Identifiers](csv-student_identifiers)
