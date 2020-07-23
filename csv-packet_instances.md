@@ -25,3 +25,9 @@ All times are in UTC.
 | plan_id | integer | Reference `id` of the student [plan](csv-plans) of which the packet is a part. |
 | started_at | timestamp | Point in time the packet was started. |
 | student_id | integer | Reference `id` of the [student](csv-students) to whose special education plan the packet belongs. |
+
+A packet instance may have multiple entries in each of the following:
+| File | Contents |
+| --- | --- |
+| [meetings](csv-meetings) | Meetings scheduled or held regarding student packets. |
+| [services](csv-services) | Services being provided as part of student special education plans. |
