@@ -11,6 +11,7 @@ This folder contains CSV exports of your raw data from the product database in [
 | [enrollments](csv-enrollments) | Student school enrollments. |
 | [grade_levels](csv-grade_levels) | Grade levels configured in the application. |
 | [plan_statuses](csv-plan_statuses) | Possible plan status values. |
+| [plans](csv-plans) | Student special education plans. |
 | [race_options](csv-race_options) | Racial identification codes configured in the application. |
 | [school_districts](csv-school_districts) | Logical groups of schools that represent a Local Education Agency. |
 | [schools](csv-schools) | Schools and buildings. |
