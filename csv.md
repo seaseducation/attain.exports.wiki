@@ -22,6 +22,7 @@ This folder contains CSV exports of your raw data from the product database in [
 | [school_districts](csv-school_districts) | Logical groups of schools that represent a Local Education Agency. |
 | [schools](csv-schools) | Schools and buildings. |
 | [service_agencies](csv-service_agencies) | Agencies that provide special education services to students. |
+| [service_categories](csv-service_categories) | User-defined categories for special education services. |
 | [staff_assignments](csv-staff_assignments) | Students assigned to staff members. |
 | [staff_schools](csv-staff_schools) | Staff member school assignments. |
 | [staffs](csv-staffs) | Staff members. |
