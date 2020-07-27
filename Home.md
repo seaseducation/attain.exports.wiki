@@ -10,7 +10,7 @@ The export folder will contain the following subfolders:
 | --- | --- |
 | [attachments](attachments) | Uploaded documents attached the student record or to a specific packet instance. |
 | [csv](csv) | Your raw data exported from our database in compressed CSV format. |
-| [json](json) | Your raw data exported in compressed JSON format. |
+| json | Your raw data exported in compressed JSON format. These files are the source for the CSV exports. |
 | [pdf](pdf) | Export of your packet instances and goal progress reports in PDF format.
 
 Use the links on each item above to explore documentation about each folder and its contents.
