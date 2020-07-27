@@ -11,7 +11,7 @@ This file contains the collection of meetings held concerning the packet instanc
 | note | text | Note or description of the meeting. |
 | packet_instance_id | integer | Reference `id` of the [packet instance](csv-packet_instances) for which the meeting is held. |
 | student_id | integer | Reference `id` of the [student](csv-students) for whose packet instance the meeting is held. |
-| student_notice | bool | ??? |
+| student_notice | bool | Internal use. Will be removed in the future. |
 
 A meeting may have multiple entries in each of the following:
 | File | Contents |
