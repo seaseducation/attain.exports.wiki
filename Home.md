@@ -1,5 +1,3 @@
-**Please note: This documentation is a work-in-progress. Any pages not listed or listed in the sidebar to the right with \*\* before their name are not yet complete.**
-
 # Attain Exports
 
 As a departing customer of SEAS Attain, you will be provided an export of data from the system. This data will typically be placed in an export folder on our secure FTP server within a few days of your service period coming to an end.
