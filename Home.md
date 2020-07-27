@@ -100,3 +100,6 @@ Exception: Files with no records to export will have no header (completely blank
 
        "aaa","b""bb","ccc"
 ````
+
+### JSON Files
+JSON exports contain the raw data export from which the CSV files were created. They contain the same data as the CSV files, arranged into the hierarchy found in the navigation menu to the right.
