@@ -105,4 +105,4 @@ JSON exports contain the raw data export from which the CSV files were created. 
 ## Schema
 This is a visual representation of the entities contained in the export files. To get a close up look, you can [download the schema](https://drive.google.com/file/d/1buy6AgZeau9GgkqkCyLBH6KUeCmA2QwH/view?usp=sharing) which can be opened with the free [UML Designer](http://www.umldesigner.org/).
 
-![UML Diagram Image](https://drive.google.com/file/d/11CqlEqWJUMJt1JPUUV4vIxZv0V2u2xuE/view?usp=sharing)
+![UML Diagram Image](https://drive.google.com/uc?export=view&id=11CqlEqWJUMJt1JPUUV4vIxZv0V2u2xuE)
