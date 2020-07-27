@@ -103,6 +103,6 @@ Exception: Files with no records to export will have no header (completely blank
 JSON exports contain the raw data export from which the CSV files were created. They contain the same data as the CSV files, arranged into the hierarchy found in the navigation menu to the right.
 
 ## Schema
-This is a visual representation of the entities contained in the export files. To get a close up look, you can [download the schema](https://drive.google.com/file/d/1buy6AgZeau9GgkqkCyLBH6KUeCmA2QwH/view?usp=sharing) which can be opened with the free [UML Designer](http://www.umldesigner.org/).
+This is a visual representation of the entities contained in the export files. To get a close up look, you can [download the schema](https://drive.google.com/uc?export=view&id=1buy6AgZeau9GgkqkCyLBH6KUeCmA2QwH) which can be opened with the free [UML Designer](http://www.umldesigner.org/).
 
 ![UML Diagram Image](https://drive.google.com/uc?export=view&id=11CqlEqWJUMJt1JPUUV4vIxZv0V2u2xuE)
