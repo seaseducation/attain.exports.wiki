@@ -9,4 +9,4 @@ This file contains the units of time that describe how often a special education
 | description | text | User-assigned description of the frequency. |
 | position | integer | Sort order. |
 | title | varchar | User-assigned title/name of the service frequency. |
-| weeks | numeric(5,2) | Number of weeks (whole or fractional) that make up the unit of time. Common examples: <ul><li>day: 0.2</li><li>week: 1.0</li><li>month: 4.0</li><li>quarter: 9.0</li><li>semester: 18.0</li></ul> |
+| weeks | numeric(5,2) | Number of weeks (whole or fractional) that make up the unit of time. Days are typically represented as `0.2` weeks. |
