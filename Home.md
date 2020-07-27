@@ -68,6 +68,8 @@ Note: Exports created before 2020-07-20 had `LF` line delimiters. Exports create
 ````
 All exported CSV files will contain a header line. Some special fields are exported in the left-most columns (notably the `id`) field, while most appear afterward in alphabetical order.
 
+Exception: Files with no records to export will have no header (completely blank). A blank file means the file does not apply to you and can be disregarded.
+
 ````
    4.  Within the header and each record, there may be one or more
        fields, separated by commas.  Each line should contain the same
@@ -98,6 +100,3 @@ All exported CSV files will contain a header line. Some special fields are expor
 
        "aaa","b""bb","ccc"
 ````
-
-### Empty file with no header
-Some files may not apply to you. If you do not have at least one record to be exported in a file, the entire file will be blank without a header.
