@@ -98,3 +98,6 @@ All exported CSV files will contain a header line. Some special fields are expor
 
        "aaa","b""bb","ccc"
 ````
+
+### Empty file with no header
+Some files may not apply to you. If you do not have at least one record to be exported in a file, the entire file will be blank without a header.
