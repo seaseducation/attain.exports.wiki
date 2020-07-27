@@ -12,6 +12,7 @@
   - [School Districts](csv-school_districts)
   - [Schools](csv-schools)
   - [Service Agencies](csv-service_agencies)
+  - [Service Categories](csv-service_categories)
   - [Staff](csv-staffs)
     - [Staff School Assignments](csv-staff_schools)
     - [Staff Student Assignments](csv-staff_assignments)
