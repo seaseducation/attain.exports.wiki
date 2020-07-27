@@ -15,6 +15,7 @@
   - [Service Categories](csv-service_categories)
   - [Service Delivery Methods](csv-service_delivery_methods)
   - [Service Durations](csv-service_durations)
+  - [Service Environments](csv-service_environments)
   - [Staff](csv-staffs)
     - [Staff School Assignments](csv-staff_schools)
     - [Staff Student Assignments](csv-staff_assignments)
