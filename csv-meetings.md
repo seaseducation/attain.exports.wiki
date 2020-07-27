@@ -2,6 +2,7 @@
 This file contains the collection of meetings held concerning the packet instance.
 
 | Field | Type | Description |
+| --- | --- | --- |
 | id | integer | Reference `id` of the meeting. |
 | location | text | Location of the meeting. |
 | locked | bool | ??? |
