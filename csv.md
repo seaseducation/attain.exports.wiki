@@ -24,7 +24,8 @@ This folder contains CSV exports of your raw data from the product database in [
 | [service_agencies](csv-service_agencies) | Agencies that provide special education services to students. |
 | [service_categories](csv-service_categories) | User-defined categories for special education services. |
 | [service_delivery_methods](csv-service_delivery_methods) | Mechanisms by which special education services may be provided. |
-| [service_durations](csv-service_durations) | Units of time in which special education services are given. |
+| [service_durations](csv-service_durations) | Units of time in which special education services are provided. |
+| [service_environments](csv-service_environments) | Environments in which special education services are provided. |
 | [staff_assignments](csv-staff_assignments) | Students assigned to staff members. |
 | [staff_schools](csv-staff_schools) | Staff member school assignments. |
 | [staffs](csv-staffs) | Staff members. |
