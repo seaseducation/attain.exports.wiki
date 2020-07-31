@@ -18,7 +18,7 @@ Date values in this file do not conform to same rules as described on the home p
 
 Dates/times in plan attributes come from a variety of sources and formats. For attributes with a category of `date`, the `value` field will be converted to ISO 8601. Some are in UTC while others are in your local time zone.
 
-To distinguish between them, date values in this file that do **not** have the trailing `Z` should be assumed to be in **your local time zone** rather than UTC. As per ISO 8601, values **with** a trailing `Z` are in UTC.
+To distinguish between them, date values in this file that do **not** have the trailing `Z` should be assumed to be in **your local time zone**. As per ISO 8601, values **with** a trailing `Z` are in UTC.
 
 Examples:
 - `2019-11-03T13:30:00.0000000` would be in your local time zone.
