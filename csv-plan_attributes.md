@@ -6,8 +6,11 @@ Most values from packets used for reports that do not have dedicated fields in o
 | Field | Type | Description |
 | --- | --- | --- |
 | id | uuid | Reference `id` of the plan attribute value. |
+| category | varchar | Describes the data type of the attribute. |
 | key | varchar | Key value of the attribute type. This value is not likely to be meaningful, but may distinguish between attribute values with the same name. |
 | name | varchar | Meaningful name of the attribute value. |
 | plan_id | integer | Reference `id` of the student [plan](csv-plans) to which the value applies or from which the value was extracted. |
 | student_id | integer | Reference `id` of the [student](csv-students)` to which the value applies. |
-| value | varchar | Value of the attribute. |
+| value | varchar | Value of the attribute. See below for information about date values.|
+
+For attributes with a category of `date`, the `value` field will be converted to ISO 8601. Unlike other export files, date values that do **not** have the trailing `Z` should be assumed to be in **your local time zone** rather than UTC. As per ISO 8601, values with a trailing `Z` are in UTC.
