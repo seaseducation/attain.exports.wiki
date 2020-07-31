@@ -13,4 +13,8 @@ Most values from packets used for reports that do not have dedicated fields in o
 | student_id | integer | Reference `id` of the [student](csv-students)` to which the value applies. |
 | value | varchar | Value of the attribute. See below for information about date values.|
 
-For attributes with a category of `date`, the `value` field will be converted to ISO 8601. Unlike other export files, date values that do **not** have the trailing `Z` should be assumed to be in **your local time zone** rather than UTC. As per ISO 8601, values with a trailing `Z` are in UTC.
+For attributes with a category of `date`, the `value` field will be converted to ISO 8601. Unlike other export files, date values that do **not** have the trailing `Z` should be assumed to be in **your local time zone** rather than UTC. As per ISO 8601, values **with** a trailing `Z` are in UTC.
+
+Example:
+- `2019-11-03T13:30:00.0000000` would be in your local time zone.
+- `2019-11-03T13:30:00.0000000Z` would be in UTC.
