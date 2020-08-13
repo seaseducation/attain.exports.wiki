@@ -2,6 +2,8 @@ This folder contains CSV exports of your raw data from the product database in [
 
 | File | Contents |
 | --- | --- |
+| [collection_items](csv-collection_items) | Reference values for some custom plan attributes. |
+| [collections](csv-collections) | Grouping for collection items. |
 | [contact_addresses](csv-contact_addresses) | Addresses of student contacts. |
 | [contact_electronic_contacts](csv-contact_electronic_contacts) | Electronic contact methods of student contacts. |
 | [contacts](csv-contacts) | Student parent/guardian/contact information. |
