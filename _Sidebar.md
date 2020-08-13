@@ -3,6 +3,8 @@
   - [Packet Instance Attachments](attachments-packet_instances)
   - [Student Attachments](attachments-students)
 - [CSVs](csv)
+  - [Collection Items](csv-collection_items)
+  - [Collections](csv-collections)
   - [Delay Reasons](csv-delay_reasons)
   - [Disabilities](csv-disabilities)
   - [English Proficiency Levels](csv-english_proficiency_levels)
