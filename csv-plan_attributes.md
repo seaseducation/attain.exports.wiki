@@ -11,7 +11,7 @@ Most values from packets used for reports that do not have dedicated fields in o
 | name | varchar | Meaningful name of the attribute value. |
 | plan_id | integer | Reference `id` of the student [plan](csv-plans) to which the value applies or from which the value was extracted. |
 | student_id | integer | Reference `id` of the [student](csv-students)` to which the value applies. |
-| value | varchar | Value of the attribute. See below for information about date values.|
+| value | varchar | Value of the attribute. See below for information about date values. Some values may or may not be meaningful. Some may cross-reference the `value` field of a [collection item](csv-collection_items) in a specific [collection](csv-collections). More information about specific attributes is usually available upon request. |
 
 ## Dates
 Date values in this file do not conform to same rules as described on the home page of the wiki.
