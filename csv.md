@@ -1,4 +1,4 @@
-This folder contains CSV exports of your raw data from the product database in [compressed CSV format](https://github.com/seaseducation/attain.exports/wiki#compression--format).
+This folder contains CSV exports of your raw data from the product database in CSV format.
 
 | File | Contents |
 | --- | --- |
