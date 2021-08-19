@@ -8,7 +8,6 @@ The export folder will contain the following subfolders:
 | --- | --- |
 | [attachments](attachments) | Uploaded documents attached the student record or to a specific packet instance. |
 | [csv](csv) | Your raw data exported from our database in compressed CSV format. |
-| json | Your raw data exported in compressed JSON format. These files are the source for the CSV exports. |
 | [pdf](pdf) | Export of your packet instances and goal progress reports in PDF format.
 
 Use the links on each item above to explore documentation about each folder and its contents.
@@ -28,10 +27,6 @@ CSV and JSON files are table exports from a normalized database schema. There ar
 | student_id | integer | Reference `id` of the [student](students) ... |
 
 In this case, the value of the `student_id` field in that file references the `id` field of the students file. This is used as an example since the `student_id` field will not appear to contain a meaningful value to you. The documentation on the students file will specify where to locate a meaningful identifier for the student.
-
-## Compression & Format
-CSV and JSON files are compressed using GZip compression and bear a `.gz` file extension. Most any compression software can extract the compressed files. The following software has been verified to work with the export files:
-- 7-Zip (free)
 
 ### CSV Files
 CSV exports adhere strictly to [RFC-4180 Section 2](https://tools.ietf.org/html/rfc4180#section-2). The relevant parts are quoted below with additional information that may be useful.
@@ -101,10 +96,9 @@ Exception: Files with no records to export will have no header (completely blank
        "aaa","b""bb","ccc"
 ````
 
-### JSON Files
-JSON exports contain the raw data export from which the CSV files were created. They contain the same data as the CSV files, arranged into the hierarchy found in the navigation menu to the right.
-
 ## Schema
 This is a visual representation of the entities contained in the export files. To get a close up look, you can [download the schema](https://drive.google.com/uc?export=view&id=1buy6AgZeau9GgkqkCyLBH6KUeCmA2QwH) which can be opened with the free [UML Designer](http://www.umldesigner.org/).
 
 ![UML Diagram Image](https://drive.google.com/uc?export=view&id=11CqlEqWJUMJt1JPUUV4vIxZv0V2u2xuE)
+
+This diagram may not be up-to-date.
