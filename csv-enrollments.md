@@ -10,6 +10,7 @@ This file contains the student's school enrollments.
 | end_comments | varchar | User-entered comments about the end of the enrollment. |
 | end_date | date | Last effective date of the enrollment. |
 | end_reason | varchar | Reason for the end of the enrollment. |
+| grade_level_id | integer | Reference `id` of the student's [Grade Level](csv-grade_levels) during the enrollment. |
 | previous_school_district | varchar | User-entered information about the student's previous school district. |
 | school_id | integer | Reference `id` of the [school](csv-schools) in which the student is/was enrolled. |
 | start_date | date | First effective date of the enrollment. |
