@@ -15,7 +15,6 @@ This file contains records about individual students. Please note that meaningfu
 | extended_school_year | bool | Whether the student receives extended school year (ESY) services.
 | first_name | varchar | Student's first name. |
 | gender | varchar | Student's gender. |
-| grade_level_id | integer | Reference `id` of the student's [Grade Level](csv-grade_levels). |
 | last_name | varchar | Student's last name. |
 | medically_fragile | bool | Whether the student is considered to be medically fragile. |
 | middle_name | varchar | Student's middle name. |
